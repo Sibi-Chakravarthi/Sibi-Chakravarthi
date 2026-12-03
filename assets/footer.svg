@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 160" width="1200" height="160" role="img" aria-label="while alive: build, break, learn">
+<defs>
+<linearGradient id="w1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7c3aed" stop-opacity=".55"/><stop offset="1" stop-color="#0d1117" stop-opacity=".9"/></linearGradient>
+<linearGradient id="w2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#06b6d4" stop-opacity=".35"/><stop offset="1" stop-color="#0d1117" stop-opacity=".9"/></linearGradient>
+<clipPath id="fc"><rect width="1200" height="160" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#fc)">
+<rect width="1200" height="160" fill="#0d1117"/>
+<path d="M0 80 Q150 40 300 80 T600 80 T900 80 T1200 80 T1500 80 T1800 80 T2100 80 T2400 80 V160 H0Z" fill="url(#w2)"><animateTransform attributeName="transform" type="translate" from="-600 0" to="0 0" dur="14s" repeatCount="indefinite"/></path>
+<path d="M0 95 Q150 55 300 95 T600 95 T900 95 T1200 95 T1500 95 T1800 95 T2100 95 T2400 95 V160 H0Z" fill="url(#w1)"><animateTransform attributeName="transform" type="translate" from="0 0" to="-600 0" dur="10s" repeatCount="indefinite"/></path>
+<text x="600" y="72" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" fill="#c4b5fd">while (alive) { build(); break(); learn(); }</text>
+</g>
+</svg>

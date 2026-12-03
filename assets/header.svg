@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Sibi Chakravarthi">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset=".55" stop-color="#150f30"/><stop offset="1" stop-color="#2a1457"/></linearGradient>
+<linearGradient id="ti" x1="0" x2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#c4b5fd"/><stop offset="1" stop-color="#67e8f9"/></linearGradient>
+<filter id="bl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="45"/></filter>
+<pattern id="gr" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".05"/></pattern>
+<clipPath id="cp"><rect width="1200" height="300" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#cp)">
+<rect width="1200" height="300" fill="url(#bg)"/>
+<rect width="1200" height="300" fill="url(#gr)"/>
+<circle cx="980" cy="60" r="120" fill="#7c3aed" opacity=".45" filter="url(#bl)"><animateTransform attributeName="transform" type="translate" values="0 0;-60 40;0 0" dur="12s" repeatCount="indefinite"/></circle>
+<circle cx="1100" cy="260" r="100" fill="#06b6d4" opacity=".3" filter="url(#bl)"><animateTransform attributeName="transform" type="translate" values="0 0;40 -50;0 0" dur="14s" repeatCount="indefinite"/></circle>
+<text x="905" y="90" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" fill="#c4b5fd" opacity=".22">0xCAFEBABE
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="7s" repeatCount="indefinite"/></text>
+<text x="1040" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" fill="#c4b5fd" opacity=".22">DDA
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="9s" repeatCount="indefinite"/></text>
+<text x="930" y="235" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" fill="#c4b5fd" opacity=".22">GATT
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="8s" repeatCount="indefinite"/></text>
+<text x="1060" y="70" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" fill="#c4b5fd" opacity=".22">SARIF
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="10s" repeatCount="indefinite"/></text>
+
+<circle cx="70" cy="40" r="6" fill="#ff5f57"/><circle cx="92" cy="40" r="6" fill="#febc2e"/><circle cx="114" cy="40" r="6" fill="#28c840"/>
+<text x="70" y="86" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#8b949e">sibi@amrita:~$ whoami</text>
+<text x="68" y="158" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="1" fill="url(#ti)">Sibi Chakravarthi</text>
+<text x="70" y="212" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" fill="#a78bfa" opacity="0">systems programming · game engines · security
+<animate attributeName="opacity" dur="16s" repeatCount="indefinite" keyTimes="0;0.03;0.22;0.25;1" values="0;1;1;0;0"/></text>
+<text x="70" y="212" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" fill="#a78bfa" opacity="0">BLE mesh · JVM bytecode · raycasting · local LLMs
+<animate attributeName="opacity" dur="16s" repeatCount="indefinite" keyTimes="0;0.25;0.28;0.47;0.5;1" values="0;0;1;1;0;0"/></text>
+<text x="70" y="212" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" fill="#a78bfa" opacity="0">B.Tech AI &amp; Data Science (Quantum Tech)
+<animate attributeName="opacity" dur="16s" repeatCount="indefinite" keyTimes="0;0.5;0.53;0.72;0.75;1" values="0;0;1;1;0;0"/></text>
+<text x="70" y="212" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" fill="#a78bfa" opacity="0">building towards my own company
+<animate attributeName="opacity" dur="16s" repeatCount="indefinite" keyTimes="0;0.75;0.78;0.97;1.0" values="0;0;1;1;0"/></text>
+
+<text x="70" y="262" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#8b949e">Amrita Vishwa Vidyapeetham · Coimbatore · from Karur, Tamil Nadu</text>
+</g>
+</svg>
