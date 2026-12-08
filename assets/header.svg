@@ -15,7 +15,7 @@
 <animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="7s" repeatCount="indefinite"/></text>
 <text x="1040" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" fill="#c4b5fd" opacity=".22">DDA
 <animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="9s" repeatCount="indefinite"/></text>
-<text x="930" y="235" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" fill="#c4b5fd" opacity=".22">GATT
+<text x="930" y="235" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" fill="#c4b5fd" opacity=".22">YOLO
 <animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="8s" repeatCount="indefinite"/></text>
 <text x="1060" y="70" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" fill="#c4b5fd" opacity=".22">SARIF
 <animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="10s" repeatCount="indefinite"/></text>
@@ -25,7 +25,7 @@
 <text x="68" y="158" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="1" fill="url(#ti)">Sibi Chakravarthi</text>
 <text x="70" y="212" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" fill="#a78bfa" opacity="0">systems programming · game engines · security
 <animate attributeName="opacity" dur="16s" repeatCount="indefinite" keyTimes="0;0.03;0.22;0.25;1" values="0;1;1;0;0"/></text>
-<text x="70" y="212" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" fill="#a78bfa" opacity="0">BLE mesh · JVM bytecode · raycasting · local LLMs
+<text x="70" y="212" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" fill="#a78bfa" opacity="0">JVM bytecode · raycasting · computer vision · local LLMs
 <animate attributeName="opacity" dur="16s" repeatCount="indefinite" keyTimes="0;0.25;0.28;0.47;0.5;1" values="0;0;1;1;0;0"/></text>
 <text x="70" y="212" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" fill="#a78bfa" opacity="0">B.Tech AI &amp; Data Science (Quantum Tech)
 <animate attributeName="opacity" dur="16s" repeatCount="indefinite" keyTimes="0;0.5;0.53;0.72;0.75;1" values="0;0;1;1;0;0"/></text>
