@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 64" width="640" height="64" role="img" aria-label="0x70 End of file: Sibi-Chakravarthi">
+  <title>0x70 End of file: Sibi-Chakravarthi</title>
+  <rect x="10" y="10" width="626" height="50" fill="#45423B" />
+  <rect x="4" y="4" width="626" height="50" fill="#1A1917" stroke="#EAE6DC" stroke-width="3" />
+  <rect x="4" y="4" width="626" height="50" fill="#EAE6DC" />
+  <text x="18" y="33" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', ui-monospace, monospace" font-size="12" font-weight="700" fill="#121212">0x70 // EOF</text>
+  <text x="317" y="33" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', ui-monospace, monospace" font-size="12" font-weight="700" fill="#121212">SIBI-CHAKRAVARTHI</text>
+  <text x="616" y="33" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', ui-monospace, monospace" font-size="12" font-weight="700" fill="#121212">BUILD / DISASSEMBLE / SHIP</text>
+</svg>

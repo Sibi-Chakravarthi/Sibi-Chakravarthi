@@ -1,165 +1,174 @@
 <!--
-  Profile README for github.com/Sibi-Chakravarthi/Sibi-Chakravarthi
-
-  Folder layout this README expects (keep the assets folder next to README.md):
-    README.md
-    itsalister_-avatar-4096.png     (already in your repo)
-    assets/header.svg, footer.svg, divider.svg, languages.svg
-    assets/cards/*.svg
-
-  Search for YOUR_ and fill in: YOUR_LINKEDIN, YOUR_EMAIL, YOUR_X_HANDLE (or delete those badges).
+  GitHub Profile README: github.com/Sibi-Chakravarthi/Sibi-Chakravarthi
+  Accent: Safety Orange (#FF5500 light / #FF661A dark) — industrial warning paint for low-level systems work.
+  Placeholders to fill in Contact: YOUR_LINKEDIN, YOUR_EMAIL, YOUR_X_HANDLE
 -->
 
-<p align="center">
-  <img src="assets/header.svg" alt="Sibi Chakravarthi: systems programming, game engines, security" width="100%" />
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
+    <img src="assets/hero-light.svg" alt="Sibi Chakravarthi: 2nd-year B.Tech AI and Data Science (Quantum Tech) at Amrita Vishwa Vidyapeetham, Coimbatore. Systems, bytecode, 2.5D engines, security." width="100%" />
+  </picture>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/Sibi-Chakravarthi?style=for-the-badge&logo=github&color=7c3aed&labelColor=0d1117" alt="GitHub followers" />
-  <img src="https://komarev.com/ghpvc/?username=Sibi-Chakravarthi&style=for-the-badge&color=7c3aed&labelColor=0d1117&label=PROFILE+VIEWS" alt="Profile views" />
-  <img src="https://img.shields.io/badge/commits-229-a78bfa?style=for-the-badge&labelColor=0d1117" alt="229 commits" />
-  <img src="https://img.shields.io/badge/hackathons-4-67e8f9?style=for-the-badge&labelColor=0d1117" alt="4 hackathons" />
-</p>
+<img src="itsalister_-avatar-4096.png" align="right" width="112" alt="Pixel-art avatar of Sibi Chakravarthi wearing a red hoodie" />
 
-<p align="center"><img src="assets/divider.svg" alt="" width="70%" /></p>
+### `0x00 // IDENTITY`
 
-<img src="itsalister_-avatar-4096.png" align="right" width="170" alt="Sibi's avatar" />
+Second-year B.Tech student in **AI & Data Science (Quantum Technology)** at **Amrita Vishwa Vidyapeetham, Coimbatore** (CGPA `8.55 / 10`), from **Karur, Tamil Nadu**. Pronouns: `he/him`.
 
-# 👋 Hey, I'm Sibi
-
-I'm a second-year **B.Tech student in AI & Data Science (Quantum Technology)** at **Amrita Vishwa Vidyapeetham, Coimbatore**, originally from **Karur, Tamil Nadu**.
-
-My degree says AI, but my heart says **systems**. I like building things where I can see every layer: a JVM bytecode decompiler in pure-stdlib Python, a raycasting engine with zero game libraries, an offline auditor for research papers.
-
-When I'm not doing that, I'm usually in a hackathon, a half-finished Rust project, or tuning local LLMs on my own hardware.
-
+My degree is AI-focused, but my work skews toward systems: pure-stdlib bytecode decompilers, 2.5D raycasting engines with zero GPU libraries, offline PDF auditors, and edge robotics .
 <br clear="right" />
 
-```js
-const sibi = {
-  pronouns: "he" | "him",
-  uni: "Amrita Vishwa Vidyapeetham, Coimbatore",
-  degree: "B.Tech AI & Data Science (Quantum Technology), 2nd year",
-  code: [Python, Java, JavaScript, Rust /* learning */],
-  tools: [Ollama, PyTorch, YOLO, OpenCV, Flask, Git],
-  obsessed: ["systems programming", "game engines", "local LLMs", "security"],
-  building: "cachebox: a single-binary Rust orchestrator for a Raspberry Pi",
-  hackathons: ["Astrava", "Hacktoberfest Hack Day Coimbatore", "Nexora '26", "SIH 2026 (internal)"],
-  goal: "start my own company",
-};
-```
+---
 
-<p align="center"><img src="assets/divider.svg" alt="" width="70%" /></p>
+### `0x10 // NOW`
 
-## 🔨 Currently building
+- **cachebox (Rust, private):** building an edge-media orchestrator on a Raspberry Pi 5. Architecture, config design, and Cargo scaffold are in place; this is my first real Rust project after starting with zero prior Rust experience.
+- **INIT Club:** applying for the 2026-27 core team.
+- **Local LLMs:** running and benchmarking `Qwen2.5-Coder 14B` and `DeepSeek-R1 14B` locally on Ollama.
 
-**🦀 cachebox**: replacing a pile of Python scripts and systemd services on my Raspberry Pi home media setup with **one compiled Rust binary**: an addon server, background orchestration, a SQLite cache tracker, an embedded dashboard and a `cachebox doctor` diagnostics command.
+---
 
-- [x] Architecture and config design
-- [x] Cargo scaffold (`clap`, `serde`, `tracing`)
-- [ ] Core services
-- [ ] Embedded dashboard
-- [ ] `cachebox doctor`
+### `0x20 // TELEMETRY & ACTIVITY`
 
-> Early days, and private for now. It's also my excuse to get properly good at Rust.
-
-<p align="center"><img src="assets/divider.svg" alt="" width="70%" /></p>
-
-## 🚀 Featured projects
-
-<p align="center">
-  <a href="https://github.com/Sibi-Chakravarthi/JavaDecompiler"><img src="assets/cards/neurodecomp.svg" alt="NeuroDecomp" width="49%" /></a>
-  <a href="https://github.com/Sibi-Chakravarthi/RayForge-Engine"><img src="assets/cards/rayforge.svg" alt="RayForge Engine" width="49%" /></a>
-  <a href="https://github.com/KrishivSIyer/deskreject-gaurd"><img src="assets/cards/deskreject.svg" alt="deskreject-gaurd" width="49%" /></a>
-  <a href="https://github.com/Sibi-Chakravarthi/Agro-Vision"><img src="assets/cards/agrovision.svg" alt="Agro-Vision" width="49%" /></a>
-  <img src="assets/cards/ugv-rover.svg" alt="UGV Fire Rover" width="49%" />
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg" />
+    <img src="assets/stats-light.svg" alt="Live GitHub telemetry: repository count, commits, stars, followers, and language shares" width="410" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/isocalendar-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/isocalendar-light.svg" />
+    <img src="assets/isocalendar-light.svg" alt="Half-year isometric commit calendar generated via lowlighter/metrics in Asia/Kolkata timezone" width="410" />
+  </picture>
 </p>
 
-| Project | What I built | Status |
+<!-- STATS:START -->
+> Live public GitHub API (`2026-12-09`; full private + isometric calendar history populates on first GitHub Action run with `METRICS_TOKEN`): **6 repositories**, **212 commits** (public repo commits), **6 public stars**, **7 followers**. Top languages: PYTHON (`831 KB`, `78%`), JS/HTML/CSS (`158 KB`, `15%`), JAVA (`74 KB`, `7%`). Excludes `Campus-Asst`.
+<!-- STATS:END -->
+
+---
+
+### `0x30 // SELECTED WORK`
+
+<p>
+  <a href="https://github.com/Sibi-Chakravarthi/JavaDecompiler">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/neurodecomp-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/cards/neurodecomp-light.svg" />
+      <img src="assets/cards/neurodecomp-light.svg" alt="JavaDecompiler (NeuroDecomp): zero-dependency Python JVM decompiler and security auditor, 80 of 82 commits, 94.3% F1 on 42-class benchmark" width="410" />
+    </picture>
+  </a>
+  <a href="https://github.com/Sibi-Chakravarthi/RayForge-Engine">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/rayforge-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/cards/rayforge-light.svg" />
+      <img src="assets/cards/rayforge-light.svg" alt="RayForge-Engine: 2.5D raycasting engine in pure Java2D, 53 of 55 commits, ~72 days" width="410" />
+    </picture>
+  </a>
+  <a href="https://github.com/Sibi-Chakravarthi/Agro-Vision">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/agrovision-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/cards/agrovision-light.svg" />
+      <img src="assets/cards/agrovision-light.svg" alt="Agro-Vision: crop disease detection across 21 classes using YOLO11, 24 of 60 commits (team of 4), ASTRAVA 2026 1st place" width="410" />
+    </picture>
+  </a>
+  <a href="https://github.com/KrishivSIyer/deskreject-gaurd">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/deskreject-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/cards/deskreject-light.svg" />
+      <img src="assets/cards/deskreject-light.svg" alt="deskreject-gaurd: offline academic paper auditor, 20 of 47 commits (team of 4), MIT licensed" width="410" />
+    </picture>
+  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/ugv-rover-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/cards/ugv-rover-light.svg" />
+    <img src="assets/cards/ugv-rover-light.svg" alt="UGV Fire Rover (private solo project): Waveshare rover, Raspberry Pi camera stream, laptop YOLO brain (~97% accuracy), ~20 Hz UDP control, 0.5 s dead-man's switch" width="410" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/p2chat-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/cards/p2chat-light.svg" />
+    <img src="assets/cards/p2chat-light.svg" alt="P2Chat (archived): offline peer-to-peer BLE chat app built with Kotlin, Android, and Jetpack Compose" width="410" />
+  </picture>
+</p>
+
+<!-- PROJECTS_TABLE:START -->
+| Project | Live commits & stars | Technical scope | Status |
+| --- | --- | --- | --- |
+| **[JavaDecompiler (NeuroDecomp)](https://github.com/Sibi-Chakravarthi/JavaDecompiler)** | `80 / 82` commits (`1*`) | ~16.8k lines pure-stdlib Python: `.class`/`.jar` parser, disassembler, CFG builder, symbolic stack lifter, Ollama name restoration, 3-layer security auditor (30+ CWEs, SARIF export), 3-pane web UI, 94.3% F1 on 42-class benchmark | `v0.3.0`, ~52 days |
+| **[RayForge-Engine](https://github.com/Sibi-Chakravarthi/RayForge-Engine)** | `53 / 54` commits (`1*`) | 2.5D raycasting engine in pure Java2D (zero external game or GPU libraries): DDA raycasting, Z-buffered sprites, A* pathfinding, weapons/items, Python procedural map generator | Playable, multi-wave, ~72 days |
+| **[Agro-Vision](https://github.com/Sibi-Chakravarthi/Agro-Vision)** | `24 / 60` commits (`2*`) | Team of 4: dataset prep, augmentation, custom YOLO11 training (21 classes), plus early UI and drone-imagery heatmap features; OpenCV HSV scoring and 8-language Edge TTS Telegram bot | Working MVP, ASTRAVA 2026 winner |
+| **[deskreject-gaurd](https://github.com/KrishivSIyer/deskreject-gaurd)** | `20 / 47` commits (`1*`) | Team of 4: PDF ingestion and layout engine, pipeline and risk scoring, synthetic benchmark and eval harness, tests; pairs deterministic checks with local Gemma 4 vision on Ollama and Streamlit UI | Working MVP, MIT (teammate's repo) |
+| **UGV Fire Rover** | Solo | Waveshare rover + Raspberry Pi camera stream to laptop YOLO brain (~97% accuracy), ~20 Hz UDP motor commands, state machine (`SEARCHING`, `TRACKING`, `DWELL`, `RETREATING`), EMA proximity logic, 0.5 s dead-man's switch | Working, private |
+| **P2Chat** | Unlinked | Offline peer-to-peer BLE chat app built with Kotlin, Android, and Jetpack Compose (largely AI-generated) | Archived |
+<!-- PROJECTS_TABLE:END -->
+
+---
+
+### `0x40 // RECEIPTS`
+
+| Event / Org | Outcome | My exact part |
 | --- | --- | --- |
-| **[NeuroDecomp](https://github.com/Sibi-Chakravarthi/JavaDecompiler)** | Almost all of it: the `.class`/`.jar` parser, disassembler, CFG builder, symbolic stack lifter, local-LLM semantic restorer, 3-layer security auditor (30+ CWEs, SARIF export) and the 3-pane web UI | v0.3.0, ~52 days of work |
-| **[RayForge Engine](https://github.com/Sibi-Chakravarthi/RayForge-Engine)** | The whole engine: raycaster, renderer, game loop, A* enemies, weapons and items, plus the Python map generator | Playable, multi-wave |
-| **[deskreject-gaurd](https://github.com/KrishivSIyer/deskreject-gaurd)** | PDF ingestion and layout engine, pipeline and risk scoring, synthetic benchmark and eval harness, tests, Streamlit UI fixes (team of 4) | Working MVP, MIT licensed |
-| **[Agro-Vision](https://github.com/Sibi-Chakravarthi/Agro-Vision)** | Dataset prep, augmentation and the YOLOv11s training pipeline, plus the early UI and map features (team of 4) | Working MVP |
-| **UGV Fire Rover** | Solo: Pi-side camera streamer, UDP motor listener with a deadman stop, and the laptop-side YOLO "brain" | Working, private |
+| **ASTRAVA 2026** (Mar 2026, Dr. AIT Bengaluru, 400+ participants) | **1st Place, Smart Agriculture** (Best Green Innovation Award, cash prize) | Built **Agro-Vision** in 24 hours with a team of 4 (dataset prep, augmentation, YOLO11 training pipeline, early UI/maps) |
+| **Smart India Hackathon 2026** (Amrita internal round) | **Team Leader**, Team Tomato Chutney (4 members) | `18 / 54` commits in `SIH26-A0H-T143` (private); worked on PS 26131 (crop disease/pest), PS 26090 (*KalaSetu* multilingual cataloger, dynamic pricing, ONDC/GeM/CSV export), and PS 26137 (*QIMORA* prototype, PPT, demo video) |
+| **Hacktoberfest Hack Day Coimbatore** (Oct 2026, Init Club x IDEA Club) | Shipped `deskreject-gaurd` (MIT) | `20 / 47` commits: PDF ingestion/layout engine, pipeline and risk scoring, benchmark and eval harness, tests |
+| **Nexora '26** | Built `Crop-Disaster-Alerting-System` (private team repo) | `11 / 28` commits: unified Flask app, fungicide recommender lookup, EfficientNet-B0 scripts (Tamil voice output, WhatsApp bot) |
+| **Tensor Club** | Member | Proposed **LectureLens** (turns smartboard captures and lecture audio into structured, searchable notes); selected as a club project idea |
+| **INIT Club** | Applicant | Applying for the 2026-27 core team |
 
-<p align="center"><img src="assets/divider.svg" alt="" width="70%" /></p>
+---
 
-## 🏆 Hackathons and team builds
+### `0x50 // STACK`
 
-| Event | What we built | My part |
-| --- | --- | --- |
-| **Astrava Hackathon** | [Agro-Vision](https://github.com/Sibi-Chakravarthi/Agro-Vision), crop disease detection with a voice bot | Training pipeline and early UI |
-| **Hacktoberfest Hack Day Coimbatore** (Init Club × IDEA Club) | [deskreject-gaurd](https://github.com/KrishivSIyer/deskreject-gaurd), an offline paper auditor | Core ingestion, scoring and the eval harness |
-| **Nexora '26** | Crop Disaster Alerting System, an Agro-Vision successor with a fungicide recommender, Tamil voice output and a WhatsApp bot | Unified the Flask app, built the fungicide lookup and the EfficientNet-B0 scripts |
-| **Smart India Hackathon 2026** (Amrita internal round) | Submissions for two problem statements: crop disease and pest management, and AI-driven cataloging for artisans | Team leader of **Team Tomato Chutney** |
-
-<p align="center"><img src="assets/divider.svg" alt="" width="70%" /></p>
-
-## 📊 By the numbers
-
-<!-- Activity chart removed until it is regenerated without the archived project -->
-
-<p align="center">
-  <img src="assets/languages.svg" alt="Approximate lines of code per language" width="100%" />
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg" />
+    <img src="assets/stack-light.svg" alt="Honest stack tiers. Daily: Python (main), Java, PyTorch, YOLO11, OpenCV, Ollama, ChromaDB, Git, GitHub, Linux, Flask, Streamlit, Raspberry Pi 5, home server (Jellyfin, Immich). Learning & Prior: Rust via cachebox; Kotlin and Jetpack Compose via archived P2Chat." width="100%" />
+  </picture>
 </p>
 
-<p align="center"><img src="assets/divider.svg" alt="" width="70%" /></p>
+- **Daily:** Python (main), Java, PyTorch / YOLO11 / OpenCV, Ollama (ReAct agents, ChromaDB RAG), Flask, Streamlit, Git / GitHub, Linux, Raspberry Pi 5, home server admin (Jellyfin, Immich).
+- **Learning & Prior:** Rust (first real build via `cachebox`); Kotlin / Android / Jetpack Compose (used in archived BLE app `P2Chat`).
 
-## 🧰 Toolbox
+---
+
+### `0x60 // NOW PLAYING`
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust (learning)" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
-  <br />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/YOLO-111F68?style=for-the-badge" alt="YOLO" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
-  <img src="https://img.shields.io/badge/ChromaDB-FF6446?style=for-the-badge" alt="ChromaDB" />
-  <br />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <br />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/spotify-top-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/spotify-top-light.svg" />
+    <img src="assets/spotify-top-light.svg" alt="0x60 Now Playing section frame" width="300" />
+  </picture><br />
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=mcxxj7hcjaeu6zqyxq4owc308&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false" alt="Live Spotify playback card via spotify-github-profile (collapses when playback is offline)" width="300" />
+  </a><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/spotify-bot-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/spotify-bot-light.svg" />
+    <img src="assets/spotify-bot-light.svg" alt="Spotify widget status bar" width="300" />
+  </picture><br />
+  <sub>Live Spotify playback rendered by <code>spotify-github-profile</code>. Returns an empty block when nothing is playing.</sub>
 </p>
 
-<p align="center"><img src="assets/divider.svg" alt="" width="70%" /></p>
+---
 
-## 📈 GitHub stats
+### `0x70 // CONTACT`
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sibi-Chakravarthi&show_icons=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&icon_color=67e8f9" alt="GitHub stats" height="170" />
-  <img src="https://streak-stats.demolab.com/?user=Sibi-Chakravarthi&hide_border=true&background=0D1117&ring=A78BFA&fire=F472B6&currStreakLabel=A78BFA&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" alt="GitHub streak" height="170" />
-</p>
+Open to building systems tools, hackathons .
 
-<sub>These two cards only count public activity. The language chart above comes from a local audit of my repos, private ones included.</sub>
+- **LinkedIn:** [linkedin.com/in/sibi-chakravarthi-991435336](https://www.linkedin.com/in/sibi-chakravarthi-991435336/)
+- **Email:** [sibichakravarthima31@gmail.com](mailto:sibichakravarthima31@gmail.com)
+- **X:** [@itzsibi_](https://x.com/itzsibi_)
 
-<p align="center"><img src="assets/divider.svg" alt="" width="70%" /></p>
-
-## 🤝 Let's connect
-
-I like meeting people who build weird, low-level, ambitious things, so if you want to team up on a hackathon, talk Rust, or argue about bytecode, say hi.
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://x.com/YOUR_X_HANDLE"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-</p>
-
-```text
-         _ __    _
-   _____(_) /_  (_)
-  / ___/ / __ \/ /
- (__  ) / /_/ / /
-/____/_/_.___/_/
-```
-
-<p align="center">
-  <img src="assets/footer.svg" alt="while (alive) { build(); break(); learn(); }" width="100%" />
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg" />
+    <img src="assets/footer-light.svg" alt="0x70 End of file: Sibi-Chakravarthi" width="100%" />
+  </picture>
 </p>

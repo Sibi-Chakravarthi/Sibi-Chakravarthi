@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 32" width="320" height="32" role="img" aria-label="Spotify widget footer rail">
+  <title>Spotify widget footer rail</title>
+  <rect x="7" y="4" width="308" height="22" fill="#121212" />
+  <rect x="2" y="0" width="308" height="22" fill="#E7E2D6" stroke="#121212" stroke-width="3" />
+  <text x="14" y="15" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', ui-monospace, monospace" font-size="10" font-weight="700" fill="#4A4843">#121212 CARD // SILENT WHEN OFFLINE</text>
+</svg>

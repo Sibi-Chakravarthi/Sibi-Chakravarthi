@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" width="640" height="260" role="img" aria-label="Stack tiers: Daily (Python, Java, PyTorch, YOLO11, OpenCV, Ollama, Git, Linux, Flask, Streamlit, Raspberry Pi 5) and Learning &amp; Prior (Rust, Kotlin, Jetpack Compose)">
+  <title>Stack tiers: Daily (Python, Java, PyTorch, YOLO11, OpenCV, Ollama, Git, Linux, Flask, Streamlit, Raspberry Pi 5) and Learning &amp; Prior (Rust, Kotlin, Jetpack Compose)</title>
+  <rect x="10" y="10" width="626" height="246" fill="#121212" />
+  <rect x="4" y="4" width="626" height="246" fill="#F4F1EA" stroke="#121212" stroke-width="3" />
+  <rect x="4" y="4" width="626" height="36" fill="#121212" />
+  <text x="16" y="26" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#F4F1EA">0x50 // STACK</text>
+  <text x="618" y="26" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#F4F1EA">HONEST TIERS</text>
+  <text x="20" y="66" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', ui-monospace, monospace" font-size="12" font-weight="700" fill="#4A4843">TIER 01 // DAILY</text>
+  <rect x="20" y="76" width="132" height="28" fill="#FF5500" stroke="#121212" stroke-width="2" />
+  <text x="86" y="94" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', ui-monospace, monospace" font-size="12" font-weight="700" fill="#121212">PYTHON (MAIN)</text>
+  <rect x="160" y="76" width="76" height="28" fill="#E7E2D6" stroke="#121212" stroke-width="2" />
+  <text x="198" y="94" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', ui-monospace, monospace" font-size="12" font-weight="700" fill="#121212">JAVA</text>
+  <rect x="244" y="76" width="162" height="28" fill="#E7E2D6" stroke="#121212" stroke-width="2" />
+  <text x="325" y="94" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', ui-monospace, monospace" font-size="12" font-weight="700" fill="#121212">PYTORCH + YOLO11</text>
+  <rect x="414" y="76" width="88" height="28" fill="#E7E2D6" stroke="#121212" stroke-width="2" />
+  <text x="458" y="94" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', ui-monospace, monospace" font-size="12" font-weight="700" fill="#121212">OPENCV</text>
+  <rect x="510" y="76" width="124" height="28" fill="#E7E2D6" stroke="#121212" stroke-width="2" />
+  <text x="572" y="94" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', ui-monospace, monospace" font-size="12" font-weight="700" fill="#121212">OLLAMA + RAG</text>
+  <rect x="20" y="112" width="122" height="28" fill="#E7E2D6" stroke="#121212" stroke-width="2" />
+  <text x="81" y="130" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', ui-monospace, monospace" font-size="12" font-weight="700" fill="#121212">GIT + GITHUB</text>
+  <rect x="150" y="112" width="78" height="28" fill="#E7E2D6" stroke="#121212" stroke-width="2" />
+  <text x="189" y="130" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', ui-monospace, monospace" font-size="12" font-weight="700" fill="#121212">LINUX</text>
+  <rect x="236" y="112" width="164" height="28" fill="#E7E2D6" stroke="#121212" stroke-width="2" />
+  <text x="318" y="130" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', ui-monospace, monospace" font-size="12" font-weight="700" fill="#121212">FLASK + STREAMLIT</text>
+  <rect x="408" y="112" width="168" height="28" fill="#E7E2D6" stroke="#121212" stroke-width="2" />
+  <text x="492" y="130" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', ui-monospace, monospace" font-size="12" font-weight="700" fill="#121212">PI 5 + HOME SERVER</text>
+  <line x1="4" y1="154" x2="630" y2="154" stroke="#121212" stroke-width="3" />
+  <text x="20" y="178" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', ui-monospace, monospace" font-size="12" font-weight="700" fill="#4A4843">TIER 02 // LEARNING &amp; PRIOR</text>
+  <rect x="20" y="188" width="84" height="24" fill="#F4F1EA" stroke="#FF5500" stroke-width="2.5" />
+  <text x="62" y="204" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#121212">RUST</text>
+  <text x="116" y="204" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', ui-monospace, monospace" font-size="12" font-weight="600" fill="#121212">Learning via cachebox (started from zero Rust).</text>
+  <rect x="20" y="218" width="212" height="24" fill="#E7E2D6" stroke="#121212" stroke-width="2" />
+  <text x="126" y="234" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#121212">KOTLIN + JETPACK COMPOSE</text>
+  <text x="244" y="234" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', ui-monospace, monospace" font-size="12" font-weight="600" fill="#4A4843">Android / BLE (used in archived P2Chat app).</text>
+</svg>
