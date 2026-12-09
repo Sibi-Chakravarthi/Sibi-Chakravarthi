@@ -133,28 +133,8 @@ My degree is AI-focused, but my work skews toward systems: pure-stdlib bytecode 
 
 ---
 
-### `0x60 // NOW PLAYING`
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/spotify-top-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/spotify-top-light.svg" />
-    <img src="assets/spotify-top-light.svg" alt="0x60 Now Playing section frame" width="300" />
-  </picture><br />
-  <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=mcxxj7hcjaeu6zqyxq4owc308&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false" alt="Live Spotify playback card via spotify-github-profile (collapses when playback is offline)" width="300" />
-  </a><br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/spotify-bot-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/spotify-bot-light.svg" />
-    <img src="assets/spotify-bot-light.svg" alt="Spotify widget status bar" width="300" />
-  </picture><br />
-  <sub>Live Spotify playback via <code>spotify-github-profile</code>. Collapses when offline.</sub>
-</p>
-
----
-
-### `0x70 // CONTACT`
+### `0x60 // CONTACT`
 
 Open to systems work, tooling, and hackathons.
 
