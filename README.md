@@ -25,8 +25,6 @@ My degree is AI-focused, but my work skews toward systems: pure-stdlib bytecode 
 ### `0x10 // NOW`
 
 - **cachebox (Rust, private):** building an edge-media orchestrator on a Raspberry Pi 5. Architecture, config design, and Cargo scaffold are in place; first real Rust build from scratch.
-- **INIT Club:** applying for the 2026–27 core team.
-- **Local LLMs:** running and benchmarking `Qwen2.5-Coder 14B` and `DeepSeek-R1 14B` locally via Ollama.
 
 ---
 
