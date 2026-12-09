@@ -98,10 +98,10 @@ My degree is AI-focused, but my work skews toward systems: pure-stdlib bytecode 
 | --- | --- | --- | --- |
 | **[JavaDecompiler (NeuroDecomp)](https://github.com/Sibi-Chakravarthi/JavaDecompiler)** | `80 / 82` commits (`1*`) | ~16.8k lines pure-stdlib Python: `.class`/`.jar` parser, disassembler, CFG builder, symbolic stack lifter, Ollama name restoration, 3-layer security auditor (30+ CWEs, SARIF export), 3-pane web UI, 94.3% F1 on 42-class benchmark | `v0.3.0`, ~52 days |
 | **[RayForge-Engine](https://github.com/Sibi-Chakravarthi/RayForge-Engine)** | `53 / 54` commits (`1*`) | 2.5D raycasting engine in pure Java2D (zero external game or GPU libraries): DDA raycasting, Z-buffered sprites, A* pathfinding, weapons/items, Python procedural map generator | Playable, multi-wave, ~72 days |
-| **[Agro-Vision](https://github.com/Sibi-Chakravarthi/Agro-Vision)** | `24 / 60` commits (`2*`) | Team of 4: dataset prep, augmentation, custom YOLO11 training (21 classes), early UI and drone-imagery heatmap features; OpenCV HSV scoring and 8-language Edge TTS Telegram bot | Working MVP, ASTRAVA 2026 winner |
-| **[deskreject-gaurd](https://github.com/KrishivSIyer/deskreject-gaurd)** | `20 / 47` commits (`1*`) | Team of 4: PDF ingestion and layout engine, pipeline and risk scoring, synthetic benchmark and eval harness, tests; deterministic checks paired with local Gemma 4 vision on Ollama and Streamlit UI | Working MVP, MIT (teammate's repo) |
+| **[Agro-Vision](https://github.com/Sibi-Chakravarthi/Agro-Vision)** | `24 / 60` commits (`2*`) | Team of 4: dataset prep, augmentation, custom YOLO11 training (21 classes), plus early UI and drone-imagery heatmap features; OpenCV HSV scoring and 8-language Edge TTS Telegram bot | Working MVP, ASTRAVA 2026 winner |
+| **[deskreject-gaurd](https://github.com/KrishivSIyer/deskreject-gaurd)** | `20 / 47` commits (`1*`) | Team of 4: PDF ingestion and layout engine, pipeline and risk scoring, synthetic benchmark and eval harness, tests; pairs deterministic checks with local Gemma 4 vision on Ollama and Streamlit UI | Working MVP, MIT (teammate's repo) |
 | **UGV Fire Rover** | Solo | Waveshare rover + Raspberry Pi camera stream to laptop YOLO brain (~97% accuracy), ~20 Hz UDP motor commands, state machine (`SEARCHING`, `TRACKING`, `DWELL`, `RETREATING`), EMA proximity logic, 0.5 s dead-man's switch | Working, private |
-| **P2Chat** | Unlinked | Offline peer-to-peer BLE chat app built with Kotlin, Android, and Jetpack Compose | Archived |
+| **P2Chat** | Unlinked | Offline peer-to-peer BLE chat app built with Kotlin, Android, and Jetpack Compose (largely AI-generated) | Archived |
 <!-- PROJECTS_TABLE:END -->
 
 </details>
