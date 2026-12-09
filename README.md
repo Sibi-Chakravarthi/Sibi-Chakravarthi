@@ -33,8 +33,6 @@ My degree says AI, but my heart says **systems**. I like building things where I
 
 When I'm not doing that, I'm usually in a hackathon, a half-finished Rust project, or tuning local LLMs on my own hardware.
 
-The long-term plan is to **start my own company**. Everything below is practice for that.
-
 <br clear="right" />
 
 ```js
