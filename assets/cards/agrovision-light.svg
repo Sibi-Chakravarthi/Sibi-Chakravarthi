@@ -4,7 +4,7 @@
   <rect x="4" y="4" width="416" height="222" fill="#F4F1EA" stroke="#121212" stroke-width="3" />
   <rect x="4" y="4" width="416" height="34" fill="#121212" />
   <text x="16" y="25" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#F4F1EA">0x32 // TEAM (4)</text>
-  <text x="408" y="25" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#F4F1EA">60 COMMITS / 2*</text>
+  <text x="408" y="25" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#F4F1EA">60 COMMITS / 3*</text>
   <rect x="342" y="58" width="54" height="32" fill="none" stroke="#FF5500" stroke-width="2" stroke-dasharray="10 4" />
   <rect x="342" y="48" width="42" height="12" fill="#FF5500" />
   <text x="345" y="57" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', ui-monospace, monospace" font-size="9" font-weight="700" fill="#121212">0.94</text>
